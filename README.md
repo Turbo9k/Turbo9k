@@ -19,8 +19,8 @@ I enjoy solving real-world problems, designing clean APIs, and building secure, 
 
 ## 🚀 Featured Projects
 
-### 🛒 Full-Stack E-Commerce Platform
-Production-style e-commerce application with secure checkout and admin tooling.
+### 🛒 Full-Stack E-Commerce Platform  
+Production-style e-commerce application with secure checkout, admin tooling, and real-world payment workflows.
 
 - Stripe payments with webhook validation
 - Authentication & role-based admin access
@@ -32,7 +32,7 @@ Production-style e-commerce application with secure checkout and admin tooling.
 ---
 
 ### ✅ Task Management App
-Real-time collaborative task and project management platform.
+Real-time collaborative task and project management platform built with WebSockets.
 
 - WebSocket-powered live updates
 - Role-based access control
